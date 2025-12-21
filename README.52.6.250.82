@@ -1,1 +1,12 @@
- travelprotectid.com @ 52.6.250.82
+travelprotectid.com — DNS setup
+
+Create an A record for the domain apex (root) pointing to the server IP:
+
+- Type: A
+- Name: @ (apex / travelprotectid.com)
+- Value: 52.6.250.82
+
+Optional:
+- For www, add a CNAME: Name: www, Type: CNAME, Value: travelprotectid.com
+- Example BIND zone line: "@ IN A 52.6.250.82"
+- Example /etc/hosts entry: "52.6.250.82 travelprotectid.com www.travelprotectid.com"
